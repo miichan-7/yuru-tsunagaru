@@ -211,7 +211,7 @@ function isPast(event) {
 
 // 申込状況に合わせた、バッジのHTMLを作る
 function statusBadge(status) {
-  const cls = { "受付中": "status-open", "満員": "status-full", "開催済み": "status-done", "満員で開催": "status-done", "申込不要": "status-free" }[status] || "status-open";
+  const cls = { "受付中": "status-open", "満員": "status-full", "開催済み": "status-done", "満員で開催": "status-done", "申込不要": "status-free", "準備中": "status-prep" }[status] || "status-open";
   return `<span class="status ${cls}">${status}</span>`;
 }
 
@@ -223,6 +223,9 @@ function applyButtons(event) {
   }
   if (isPast(event)) {
     return `<span class="btn btn-small btn-disabled" aria-disabled="true">開催済み</span>`;
+  }
+  if (status === "準備中") {
+    return `<p class="event-actions-note">申込方法は準備中です</p>`;
   }
   if (status === "申込不要") {
     return `<p class="event-actions-note">当日、直接お越しください</p>`;

@@ -250,6 +250,7 @@ a:focus-visible, button:focus-visible {
 .status-full { background: var(--latte); color: var(--cream); }
 .status-done { background: #E6DDD3; color: #8A7A72; }
 .status-free { background: var(--gold); color: var(--cream); }
+.status-prep { background: transparent; color: var(--latte); box-shadow: inset 0 0 0 2px var(--latte); }
 .fee-free { color: var(--gold); font-weight: 700; }
 
 /* --- 写真の仮置き場所 --- */

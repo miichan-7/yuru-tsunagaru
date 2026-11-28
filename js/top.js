@@ -139,7 +139,8 @@ if (upcomingList && typeof SCHEDULE !== "undefined") {
     const circled = "①②③④⑤⑥⑦⑧⑨⑩";
     const shortLabel = (ev) => {
       const m = ev.title.match(/第(\d+)回/);
-      return PROGRAMS[ev.program].short + (m ? ` ${circled[m[1] - 1]}` : "");
+      // data に short（呼び名）があればそれを使う。なければ企画の名前
+      return (ev.short || PROGRAMS[ev.program].short) + (m ? ` ${circled[m[1] - 1]}` : "");
     };
 
     // 月ごとにグループ分けする（例：{ "2026-12": [予定, 予定], ... }）
