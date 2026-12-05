@@ -93,7 +93,7 @@ const SCHEDULE = [
     program: "morning",
     title: "コンポスト フォロー講座",
     short: "コンポスト フォロー講座",   // トップの一覧での呼び名（書かなければ企画の名前になる）
-    time: "時間は決まりしだいお知らせします",
+    time: "11:00〜",
     fee: "",
     status: "準備中",
     forms: [],   // 申込フォームができたら { label: "申し込む", url: "フォームのURL" } を入れる
