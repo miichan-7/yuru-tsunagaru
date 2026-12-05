@@ -42,7 +42,7 @@ if (reportList && typeof REPORTS !== "undefined") {
           <p class="report-date">${d.text}（${d.week}）</p>
           <h3 class="report-title"><span class="dot"></span>${r.title}</h3>
           <p class="report-comment">${r.comment}</p>
-          <p class="report-meta">アンケート回答 ${r.responses}件 ／ 満足度 ${r.satisfaction.toFixed(2)}</p>
+          ${r.responses ? `<p class="report-meta">アンケート回答 ${r.responses}件 ／ 満足度 ${r.satisfaction.toFixed(2)}</p>` : ""}
         </div>
       </article>`;
   }).join("");
