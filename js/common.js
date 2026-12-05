@@ -205,8 +205,9 @@ function getStatus(event) {
   return event.status;
 }
 // 終わった回かどうか（「開催済み」も「満員で開催」も、終わった回）
+// data で「開催済み」にした回も、当日のうちから終わった回として扱う
 function isPast(event) {
-  return parseDate(event.date) < today();
+  return parseDate(event.date) < today() || event.status === "開催済み";
 }
 
 // 申込状況に合わせた、バッジのHTMLを作る
@@ -221,7 +222,7 @@ function applyButtons(event) {
   if (status === "満員") {
     return `<span class="btn btn-small btn-disabled" aria-disabled="true">満員のため受付終了</span>`;
   }
-  if (isPast(event)) {
+  if (isPast(event) || status === "開催済み") {
     return `<span class="btn btn-small btn-disabled" aria-disabled="true">開催済み</span>`;
   }
   if (status === "準備中") {

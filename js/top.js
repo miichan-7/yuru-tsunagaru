@@ -104,7 +104,7 @@ const scheduleMini = document.getElementById("schedule-mini");
 if (upcomingList && typeof SCHEDULE !== "undefined") {
   // 今日以降の予定だけを、日付の近い順に並べる
   const futureEvents = SCHEDULE
-    .filter((ev) => parseDate(ev.date) >= today())
+    .filter((ev) => !isPast(ev))
     .sort((a, b) => parseDate(a.date) - parseDate(b.date));
 
   // --- 右：直近3件のカード ---

@@ -82,7 +82,7 @@ const SCHEDULE = [
     title: "生わさびご飯モーニング＆はじめてのコンポスト講座",
     time: "モーニング 8:30〜10:30／コンポスト講座 11:00〜",
     fee: "無料",
-    status: "受付中",
+    status: "開催済み",
     forms: [
       { label: "モーニングに申し込む", url: FORMS.morning },
       { label: "コンポスト講座に申し込む", url: FORMS.compost },
