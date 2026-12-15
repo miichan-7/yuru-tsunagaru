@@ -21,6 +21,15 @@
 // comment … レポートの文章（運営メンバーから）
 const REPORTS = [
   {
+    date: "2026-12-08",
+    program: "ikoya",
+    title: "放課後いこーや",
+    photo: ["report-1208-ikoya-1.jpg", "report-1208-ikoya-2.jpg"],
+    positions: ["55% center", "50% 60%"],
+    comment: "12月の放課後いこーやでは、スノードームづくりをしました。",
+    // アンケートの件数と満足度は、シートから自動で入ります
+  },
+  {
     date: "2026-12-05",
     program: "morning",
     title: "生わさびご飯モーニング＆はじめてのコンポスト講座（第3回・最終回）",
