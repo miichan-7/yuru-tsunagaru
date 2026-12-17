@@ -162,7 +162,7 @@ const SCHEDULE = [
     title: "くつろぎヨガ 第2回「ご褒美リラックスヨガ」",
     time: "14:00〜14:40",
     fee: "無料",
-    status: "受付中",
+    status: "開催済み",
     forms: [{ label: "申し込む", url: FORMS.yoga }],
   },
   {

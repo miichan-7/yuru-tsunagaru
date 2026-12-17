@@ -21,6 +21,15 @@
 // comment … レポートの文章（運営メンバーから）
 const REPORTS = [
   {
+    date: "2026-12-17",
+    program: "yoga",
+    title: "くつろぎヨガ 第2回「ご褒美リラックスヨガ」",
+    photo: ["report-1217-yoga-1.jpg", "report-1217-yoga-2.jpg"],
+    positions: ["center 55%", "center 70%"],
+    comment: "岩本多恵子さんを講師に迎えた、くつろぎヨガ教室の第2回。テーマは「ご褒美リラックスヨガ」でした。",
+    // アンケートの件数と満足度は、シートに入力すると自動で入ります
+  },
+  {
     date: "2026-12-08",
     program: "ikoya",
     title: "放課後いこーや（癒詩愛屋の夜カフェとのコラボ）",
